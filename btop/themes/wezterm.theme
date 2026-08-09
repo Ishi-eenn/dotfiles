@@ -1,0 +1,87 @@
+#* WezTerm-matched theme for btop
+#* Palette pulled from ~/.config/wezterm/wezterm.lua
+#*   fg #a0a9cb / gold #ae8b2d / cyan #80EBDF / muted #5c6d74
+
+# Main background — empty so terminal transparency shows through
+theme[main_bg]=""
+
+# Main text color
+theme[main_fg]="#a0a9cb"
+
+# Title color for boxes
+theme[title]="#ffffff"
+
+# Highlight color for keyboard shortcuts / active elements
+theme[hi_fg]="#ae8b2d"
+
+# Background of selected items
+theme[selected_bg]="#ae8b2d"
+
+# Foreground of selected items
+theme[selected_fg]="#000000"
+
+# Dimmed / inactive text
+theme[inactive_fg]="#5c6d74"
+
+# Text on top of graphs
+theme[graph_text]="#a0a9cb"
+
+# Meter (bar) background
+theme[meter_bg]="#5c6d74"
+
+# Misc process box text (tree lines, etc.)
+theme[proc_misc]="#80EBDF"
+
+# Box outlines
+theme[cpu_box]="#5c6d74"
+theme[mem_box]="#5c6d74"
+theme[net_box]="#5c6d74"
+theme[proc_box]="#5c6d74"
+
+# Divider lines
+theme[div_line]="#5c6d74"
+
+# Temperature gradient (cool -> hot)
+theme[temp_start]="#80EBDF"
+theme[temp_mid]="#ae8b2d"
+theme[temp_end]="#e05f5f"
+
+# CPU load gradient (low -> high)
+theme[cpu_start]="#80EBDF"
+theme[cpu_mid]="#ae8b2d"
+theme[cpu_end]="#e05f5f"
+
+# Memory free
+theme[free_start]="#2f6d63"
+theme[free_mid]="#5cbfae"
+theme[free_end]="#80EBDF"
+
+# Memory cached
+theme[cached_start]="#4a5a8f"
+theme[cached_mid]="#7684b3"
+theme[cached_end]="#a0a9cb"
+
+# Memory available
+theme[available_start]="#6d5a1c"
+theme[available_mid]="#8f7325"
+theme[available_end]="#ae8b2d"
+
+# Memory used
+theme[used_start]="#7a3535"
+theme[used_mid]="#b34c4c"
+theme[used_end]="#e05f5f"
+
+# Download graph
+theme[download_start]="#2f6d63"
+theme[download_mid]="#5cbfae"
+theme[download_end]="#80EBDF"
+
+# Upload graph
+theme[upload_start]="#6d5a1c"
+theme[upload_mid]="#8f7325"
+theme[upload_end]="#ae8b2d"
+
+# Process CPU usage gradient
+theme[process_start]="#80EBDF"
+theme[process_mid]="#ae8b2d"
+theme[process_end]="#e05f5f"
