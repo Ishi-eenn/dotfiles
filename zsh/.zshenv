@@ -12,3 +12,4 @@ export PATH="$HOME/Library/Python/3.10/bin:$PATH"
 
 # nodebrew(Node)
 export PATH=$HOME/.nodebrew/current/bin:$PATH
+. "$HOME/.cargo/env"

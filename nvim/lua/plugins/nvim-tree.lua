@@ -13,6 +13,13 @@ return {
       { "<leader>E", "<cmd>NvimTreeFindFile<cr>", desc = "Find File in Tree" },
     },
     opts = {
+      -- デフォルトのキーマップを適用しつつ、ツリー内の `s`(system_open)を解除する。
+      -- これでツリー上でもグローバルな `s`(flash 等のジャンプ)が効くようになる。
+      on_attach = function(bufnr)
+        local api = require("nvim-tree.api")
+        api.config.mappings.default_on_attach(bufnr)
+        vim.keymap.del("n", "s", { buffer = bufnr })
+      end,
       hijack_netrw = true,
       disable_netrw = true,
       view = { width = 34 },

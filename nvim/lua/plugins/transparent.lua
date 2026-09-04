@@ -16,6 +16,10 @@ return {
           "BufferLineGroupLabel",
           "BufferLineOffsetSeparator",
 
+          -- winbar(上部のパンくず。navic の関数名部分だけ背景が残るのを防ぐ)
+          "WinBar",
+          "WinBarNC",
+
           -- nvim-tree
           "NvimTreeNormal",
           "NvimTreeNormalNC",
@@ -71,6 +75,11 @@ return {
       -- blink.cmp の補完メニュー(: のコマンドライン補完など)。
       -- BlinkCmpMenu / BlinkCmpMenuBorder 等が不透明 bg を持つので一括クリア。
       require("transparent").clear_prefix("BlinkCmp")
+
+      -- winbar のパンくず(関数名など)を描画する nvim-navic。
+      -- Navic* 各グループが colorscheme 由来の bg を持ち、関数名部分だけ
+      -- 不透明になるので一括クリアして winbar 全体を均一に透過させる。
+      require("transparent").clear_prefix("Navic")
     end,
   },
 }
