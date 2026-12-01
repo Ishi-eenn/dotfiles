@@ -9,6 +9,11 @@ end)
 
 config.automatically_reload_config = true
 -- config.font = wezterm.font("DepartureMono Nerd Font Mono")
+-- 漢字が韓国語/中国語フォントにフォールバックしないよう日本語フォントを明示
+config.font = wezterm.font_with_fallback({
+	"JetBrains Mono",
+	"Hiragino Sans",
+})
 config.font_size = 15.0
 config.harfbuzz_features = { "calt=0", "clig=0", "liga=0" }
 config.use_ime = true
