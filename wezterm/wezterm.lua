@@ -14,7 +14,7 @@ config.harfbuzz_features = { "calt=0", "clig=0", "liga=0" }
 config.use_ime = true
 config.window_background_opacity = 0.70
 config.macos_window_background_blur = 20
-config.window_decorations = "RESIZE"
+config.window_decorations = "RESIZE|INTEGRATED_BUTTONS"
 -- タブバーを非表示
 config.show_tabs_in_tab_bar = true
 config.hide_tab_bar_if_only_one_tab = true
