@@ -18,6 +18,9 @@ config.font_size = 15.0
 config.harfbuzz_features = { "calt=0", "clig=0", "liga=0" }
 config.use_ime = true
 config.window_background_opacity = 0.70
+-- アプリが塗った背景色(Claude Codeの差分パネル等)も透過させる
+-- 小さいほど透ける。選択範囲などが見づらければ上げる
+config.text_background_opacity = 0.5
 config.macos_window_background_blur = 20
 config.window_decorations = "RESIZE|INTEGRATED_BUTTONS"
 -- タブバーを非表示
