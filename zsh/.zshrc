@@ -6,6 +6,11 @@ export PATH=$PATH:/Users/ishikawatsubasa/.nodebrew/current/bin/acc
 source "$ZSHDIR/rc/alias.zsh"
 
 # ----------------------------------------------------
+# help (ショートカット一覧)
+# ----------------------------------------------------
+source "$ZSHDIR/rc/help.zsh"
+
+# ----------------------------------------------------
 # cd-bookmark
 # ----------------------------------------------------
 fpath=($ZSHDIR/rc/cd-bookmark(N-/) $fpath)

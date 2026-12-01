@@ -1,0 +1,63 @@
+# 書式: "## セクション名" の後に "キー<TAB>説明" を並べる
+# help でこのファイルを表示する (zsh/rc/help.zsh)
+
+## wezterm
+Alt+Space → w	ワークスペース切り替え
+Alt+Space → e	ワークスペース名を変更
+Cmd+T	新しいタブ
+Cmd+W	タブを閉じる
+Cmd+1〜9	タブへ移動
+Ctrl+Tab / Ctrl+Shift+Tab	次 / 前のタブ
+Ctrl+Shift+PageUp/Down	タブを左右に移動
+Ctrl+Alt+%	ペインを左右に分割
+Ctrl+Alt+"	ペインを上下に分割
+Ctrl+Shift+矢印	ペイン移動
+Ctrl+Shift+Alt+矢印	ペインのサイズ変更
+Ctrl+Shift+Z	ペインをズーム切り替え
+Ctrl+Shift+X	コピーモード (v で選択, y でコピー)
+Ctrl+Shift+Space	クイックセレクト (URL等をすばやくコピー)
+Shift+ドラッグ	アプリがマウスを使っていても選択できる
+Cmd+F	スクロールバック検索
+Cmd+K	スクロールバックを消去
+Ctrl+Shift+P	コマンドパレット
+Ctrl+Shift+U	文字・絵文字選択
+Cmd+R	設定を再読み込み
+Cmd+= / Cmd+- / Cmd+0	フォント拡大 / 縮小 / リセット
+Alt+Enter	フルスクリーン切り替え
+
+## zsh
+Ctrl+R	履歴をfzfで検索
+Ctrl+T	ファイルをfzfで選んで挿入
+Alt+C	ディレクトリをfzfで選んでcd
+→ / Ctrl+E	サジェストを確定
+cdb	cd-bookmark
+pbc <dir> [file]	ファイルをクリップボードへ (既定 main.cpp)
+ojt <dir>	AtCoder: ビルドしてサンプルテスト
+oja <dir>	AtCoder: 提出
+
+## claude
+Esc	実行を中断
+Esc Esc	前のメッセージに巻き戻し
+Shift+Tab	モード切り替え (auto-accept / plan)
+Ctrl+R	プロンプト履歴を検索
+Ctrl+O	詳細トランスクリプト表示
+Ctrl+G	外部エディタでプロンプトを編集
+!<cmd>	シェルコマンドを実行
+@<path>	ファイルを参照
+/<cmd>	スラッシュコマンド (/help で一覧)
+Ctrl+C ×2	終了
+
+## nvim
+Space	リーダー (待つとwhich-keyが出る)
+Space Space	ファイル検索
+Space /	プロジェクト全体をgrep
+Space e	ファイルエクスプローラ
+Space s k	キーマップを検索
+Space g g	lazygit
+Shift+H / Shift+L	前 / 次のバッファ
+Space b d	バッファを閉じる
+gd / gr	定義へ移動 / 参照一覧
+K	ホバー (ドキュメント表示)
+Space c a	コードアクション
+Space c r	リネーム
+Ctrl+/	ターミナル切り替え
