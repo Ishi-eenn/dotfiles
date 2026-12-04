@@ -16,3 +16,8 @@ alias cdb='cd-bookmark'
 
 # ls
 alias ls='gls --color=auto --quoting-style=literal'
+
+# weztermのタブ名を変更 (引数なしで自動表示に戻す)
+title() {
+  wezterm cli set-tab-title "$*"
+}

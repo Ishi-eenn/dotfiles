@@ -31,6 +31,7 @@ Ctrl+T	ファイルをfzfで選んで挿入
 Alt+C	ディレクトリをfzfで選んでcd
 → / Ctrl+E	サジェストを確定
 cdb	cd-bookmark
+title <名前>	weztermのタブ名を変更 (引数なしで元に戻す)
 pbc <dir> [file]	ファイルをクリップボードへ (既定 main.cpp)
 ojt <dir>	AtCoder: ビルドしてサンプルテスト
 oja <dir>	AtCoder: 提出

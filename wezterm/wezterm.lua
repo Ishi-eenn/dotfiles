@@ -58,7 +58,12 @@ wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_wid
 		foreground = "#FFFFFF"
 	end
 	local edge_foreground = background
-	local title = "   " .. wezterm.truncate_right(tab.active_pane.title, max_width - 1) .. "   "
+	-- title コマンド等で手動設定した名前があれば優先し、なければペインのタイトル
+	local name = tab.tab_title
+	if not name or #name == 0 then
+		name = tab.active_pane.title
+	end
+	local title = "   " .. wezterm.truncate_right(name, max_width - 1) .. "   "
 
 	return {
 		{ Background = { Color = edge_background } },
